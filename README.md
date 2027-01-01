@@ -63,6 +63,3 @@ cd frontend
 npm run build
 ```
 
-## Author
-
-**Sefin Jose** — [GitHub](https://github.com/sefin23)
