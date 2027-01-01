@@ -2,7 +2,7 @@
 
 A full-stack hotel booking and management web application built with **React, TypeScript, Tailwind CSS, Node.js, and Express**. Guests can browse and book rooms, auditoriums/halls, and food orders, while admins can monitor daily and monthly revenue reports and manage booking statuses.
 
-> Built as a college mini project (MCA, FISAT) by **Sefin Jose**.
+> Built as a college mini project 
 
 ## Features
 
