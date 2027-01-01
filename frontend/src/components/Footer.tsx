@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Building2 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 export const Footer: React.FC = () => {
@@ -11,7 +10,7 @@ export const Footer: React.FC = () => {
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-4 sm:flex-row sm:px-6">
         <div>
           <div className="flex items-center gap-2 font-semibold text-amber-400">
-            <Building2 className="h-4 w-4" />
+            <img src="/logo.jpg" alt="Grand Hotel" className="h-6 w-6 rounded object-cover" />
             <span>Grand Hotel</span>
           </div>
           <p className="mt-2 max-w-md text-xs text-gray-500">

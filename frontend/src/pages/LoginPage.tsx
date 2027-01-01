@@ -28,9 +28,12 @@ export const LoginPage: React.FC = () => {
   return (
     <div className="mx-auto my-12 max-w-md px-4">
       <div className="rounded-2xl border border-gray-800 bg-gray-900 p-8 shadow-xl">
-        <div className="flex items-center gap-2 text-2xl font-bold text-white">
-          <LogIn className="h-6 w-6 text-amber-400" />
-          <h1>Sign In</h1>
+        <div className="flex items-center gap-3 text-2xl font-bold text-white">
+          <img src="/logo.jpg" alt="Grand Hotel" className="h-10 w-10 rounded-xl object-cover" />
+          <div className="flex items-center gap-2">
+            <LogIn className="h-5 w-5 text-amber-400" />
+            <h1>Sign In</h1>
+          </div>
         </div>
         <p className="mt-1 text-sm text-gray-400">Access your Grand Hotel bookings and account.</p>
 

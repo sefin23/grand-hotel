@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Building2, CalendarCheck, Home, LogIn, LogOut, ShieldCheck, User as UserIcon } from 'lucide-react';
+import { CalendarCheck, Home, LogIn, LogOut, ShieldCheck, User as UserIcon } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
 export const Navbar: React.FC = () => {
@@ -23,8 +23,8 @@ export const Navbar: React.FC = () => {
   return (
     <header className="sticky top-0 z-40 border-b border-gray-800 bg-gray-950/90 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
-        <Link to="/" className="flex items-center gap-2 text-lg font-bold text-amber-400">
-          <Building2 className="h-5 w-5" />
+        <Link to="/" className="flex items-center gap-2.5 text-lg font-bold text-amber-400">
+          <img src="/logo.jpg" alt="Grand Hotel" className="h-8 w-8 rounded-lg object-cover" />
           <span>Grand Hotel</span>
         </Link>
 

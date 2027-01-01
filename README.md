@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="frontend/public/logo.jpg" alt="Grand Hotel Logo" width="180" />
+</p>
+
 # Grand Hotel — Web Reservation System
 
 A full-stack hotel booking and management web application built with **React, TypeScript, Tailwind CSS, Node.js, and Express**. Guests can browse and book rooms, auditoriums/halls, and food orders, while admins can monitor daily and monthly revenue reports and manage booking statuses.
