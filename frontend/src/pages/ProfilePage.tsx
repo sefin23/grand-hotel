@@ -26,7 +26,7 @@ export const ProfilePage: React.FC = () => {
         <p className="text-gray-400">Please sign in to view your profile and bookings.</p>
         <Link
           to="/login"
-          className="mt-4 inline-block rounded-xl bg-purple-600 px-5 py-2.5 text-sm font-semibold text-white"
+          className="mt-4 inline-block rounded-xl bg-amber-500 px-5 py-2.5 text-sm font-semibold text-gray-950"
         >
           Sign In
         </Link>
@@ -44,7 +44,7 @@ export const ProfilePage: React.FC = () => {
     <div className="mx-auto max-w-5xl space-y-8 px-4 py-10 sm:px-6">
       <div className="flex items-center justify-between rounded-2xl border border-gray-800 bg-gray-900 p-6">
         <div className="flex items-center gap-4">
-          <div className="flex h-12 w-12 items-center justify-center rounded-full bg-purple-600/20 text-purple-400">
+          <div className="flex h-12 w-12 items-center justify-center rounded-full bg-amber-600/20 text-amber-400">
             <UserIcon className="h-6 w-6" />
           </div>
           <div>
@@ -52,14 +52,14 @@ export const ProfilePage: React.FC = () => {
             <p className="text-sm text-gray-400">{user.email}</p>
           </div>
         </div>
-        <span className="rounded-full bg-purple-500/15 px-3 py-1 text-xs font-semibold uppercase text-purple-300">
+        <span className="rounded-full bg-amber-500/15 px-3 py-1 text-xs font-semibold uppercase text-amber-300">
           {user.role}
         </span>
       </div>
 
       <section className="space-y-4">
         <h2 className="flex items-center gap-2 text-xl font-semibold text-white">
-          <Calendar className="h-5 w-5 text-purple-400" />
+          <Calendar className="h-5 w-5 text-amber-400" />
           <span>My Bookings</span>
         </h2>
 
@@ -76,7 +76,7 @@ export const ProfilePage: React.FC = () => {
             <p className="text-gray-400">You have no bookings yet.</p>
             <Link
               to="/book"
-              className="mt-4 inline-block rounded-xl bg-purple-600 px-5 py-2 text-sm font-semibold text-white hover:bg-purple-500"
+              className="mt-4 inline-block rounded-xl bg-amber-500 px-5 py-2 text-sm font-semibold text-gray-950 hover:bg-amber-500"
             >
               Book Now
             </Link>
@@ -105,7 +105,7 @@ export const ProfilePage: React.FC = () => {
                     <span className={`rounded-full px-3 py-1 text-xs font-semibold ${badgeClass(b.status)}`}>
                       {b.status}
                     </span>
-                    <div className="mt-2 text-lg font-bold text-purple-400">
+                    <div className="mt-2 text-lg font-bold text-amber-400">
                       ₹{b.totalAmount.toLocaleString('en-IN')}
                     </div>
                   </div>

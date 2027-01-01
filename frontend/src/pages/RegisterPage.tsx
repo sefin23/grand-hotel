@@ -30,7 +30,7 @@ export const RegisterPage: React.FC = () => {
     <div className="mx-auto my-12 max-w-md px-4">
       <div className="rounded-2xl border border-gray-800 bg-gray-900 p-8 shadow-xl">
         <div className="flex items-center gap-2 text-2xl font-bold text-white">
-          <UserPlus className="h-6 w-6 text-purple-400" />
+          <UserPlus className="h-6 w-6 text-amber-400" />
           <h1>Create Account</h1>
         </div>
         <p className="mt-1 text-sm text-gray-400">Join Grand Hotel to book rooms, halls, and dining.</p>
@@ -49,7 +49,7 @@ export const RegisterPage: React.FC = () => {
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-purple-500 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
               placeholder="Sefin Jose"
             />
           </div>
@@ -60,7 +60,7 @@ export const RegisterPage: React.FC = () => {
               required
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-purple-500 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
               placeholder="you@example.com"
             />
           </div>
@@ -72,14 +72,14 @@ export const RegisterPage: React.FC = () => {
               minLength={6}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="mt-1 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-purple-500 focus:outline-none"
+              className="mt-1 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
               placeholder="At least 6 characters"
             />
           </div>
           <button
             type="submit"
             disabled={loading}
-            className="w-full rounded-xl bg-purple-600 py-2.5 text-sm font-semibold text-white transition hover:bg-purple-500 disabled:opacity-50"
+            className="w-full rounded-xl bg-amber-500 py-2.5 text-sm font-semibold text-gray-950 transition hover:bg-amber-500 disabled:opacity-50"
           >
             {loading ? 'Creating account...' : 'Register'}
           </button>
@@ -87,7 +87,7 @@ export const RegisterPage: React.FC = () => {
 
         <p className="mt-6 text-center text-sm text-gray-400">
           Already have an account?{' '}
-          <Link to="/login" className="font-medium text-purple-400 hover:underline">
+          <Link to="/login" className="font-medium text-amber-400 hover:underline">
             Sign In
           </Link>
         </p>

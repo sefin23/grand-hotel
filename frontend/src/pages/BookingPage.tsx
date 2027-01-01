@@ -115,7 +115,7 @@ export const BookingPage: React.FC = () => {
   return (
     <div className="mx-auto max-w-7xl space-y-8 px-4 py-10 sm:px-6">
       <div className="text-center">
-        <h1 className="text-3xl font-bold text-purple-400">Create Your Booking</h1>
+        <h1 className="text-3xl font-bold text-amber-400">Create Your Booking</h1>
 
         {/* Booking Type Tabs */}
         <div className="mt-5 inline-flex gap-2 rounded-xl border border-gray-800 bg-gray-900 p-1.5">
@@ -131,7 +131,7 @@ export const BookingPage: React.FC = () => {
               onClick={() => setBookingType(id)}
               className={`flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition ${
                 bookingType === id
-                  ? 'bg-purple-600 text-white shadow'
+                  ? 'bg-amber-500 text-gray-950 shadow'
                   : 'text-gray-300 hover:bg-gray-800'
               }`}
             >
@@ -152,7 +152,7 @@ export const BookingPage: React.FC = () => {
             type="date"
             value={checkInDate}
             onChange={(e) => setCheckInDate(e.target.value)}
-            className="mt-1.5 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-purple-500 focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
           />
         </div>
         <div>
@@ -163,7 +163,7 @@ export const BookingPage: React.FC = () => {
             type="date"
             value={checkOutDate}
             onChange={(e) => setCheckOutDate(e.target.value)}
-            className="mt-1.5 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-purple-500 focus:outline-none"
+            className="mt-1.5 w-full rounded-lg border border-gray-700 bg-gray-950 px-3 py-2 text-sm text-white focus:border-amber-500 focus:outline-none"
           />
         </div>
       </div>
@@ -178,7 +178,7 @@ export const BookingPage: React.FC = () => {
       {(bookingType === 'room' || bookingType === 'both') && (
         <section className="space-y-4">
           <h2 className="flex items-center gap-2 text-xl font-semibold text-white">
-            <BedDouble className="h-5 w-5 text-purple-400" />
+            <BedDouble className="h-5 w-5 text-amber-400" />
             <span>Choose Your Room</span>
           </h2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -188,7 +188,7 @@ export const BookingPage: React.FC = () => {
                 <div
                   key={room.id}
                   className={`overflow-hidden rounded-2xl border bg-gray-900 transition ${
-                    isSelected ? 'border-purple-500 ring-2 ring-purple-500/40' : 'border-gray-800'
+                    isSelected ? 'border-amber-500 ring-2 ring-amber-500/40' : 'border-gray-800'
                   }`}
                 >
                   <img src={room.image} alt={room.type} className="h-44 w-full object-cover" />
@@ -210,7 +210,7 @@ export const BookingPage: React.FC = () => {
                       ))}
                     </div>
                     <div className="flex items-center justify-between pt-2">
-                      <span className="text-lg font-bold text-purple-400">
+                      <span className="text-lg font-bold text-amber-400">
                         ₹{room.price.toLocaleString('en-IN')}
                         <span className="text-xs font-normal text-gray-400">/night</span>
                       </span>
@@ -220,7 +220,7 @@ export const BookingPage: React.FC = () => {
                         className={`rounded-lg px-4 py-1.5 text-xs font-semibold transition ${
                           isSelected
                             ? 'bg-emerald-600 text-white'
-                            : 'bg-purple-600 text-white hover:bg-purple-500'
+                            : 'bg-amber-500 text-gray-950 hover:bg-amber-400'
                         }`}
                       >
                         {isSelected ? 'Selected' : 'Select Room'}
@@ -238,7 +238,7 @@ export const BookingPage: React.FC = () => {
       {(bookingType === 'hall' || bookingType === 'both') && (
         <section className="space-y-4">
           <h2 className="flex items-center gap-2 text-xl font-semibold text-white">
-            <Building className="h-5 w-5 text-purple-400" />
+            <Building className="h-5 w-5 text-amber-400" />
             <span>Choose Your Hall</span>
           </h2>
           <div className="grid gap-6 md:grid-cols-2">
@@ -248,7 +248,7 @@ export const BookingPage: React.FC = () => {
                 <div
                   key={hall.id}
                   className={`overflow-hidden rounded-2xl border bg-gray-900 transition ${
-                    isSelected ? 'border-purple-500 ring-2 ring-purple-500/40' : 'border-gray-800'
+                    isSelected ? 'border-amber-500 ring-2 ring-amber-500/40' : 'border-gray-800'
                   }`}
                 >
                   <img src={hall.image} alt={hall.type} className="h-44 w-full object-cover" />
@@ -270,7 +270,7 @@ export const BookingPage: React.FC = () => {
                       ))}
                     </div>
                     <div className="flex items-center justify-between pt-2">
-                      <span className="text-lg font-bold text-purple-400">
+                      <span className="text-lg font-bold text-amber-400">
                         ₹{hall.price.toLocaleString('en-IN')}
                         <span className="text-xs font-normal text-gray-400">/event</span>
                       </span>
@@ -280,7 +280,7 @@ export const BookingPage: React.FC = () => {
                         className={`rounded-lg px-4 py-1.5 text-xs font-semibold transition ${
                           isSelected
                             ? 'bg-emerald-600 text-white'
-                            : 'bg-purple-600 text-white hover:bg-purple-500'
+                            : 'bg-amber-500 text-gray-950 hover:bg-amber-400'
                         }`}
                       >
                         {isSelected ? 'Selected' : 'Select Hall'}
@@ -297,7 +297,7 @@ export const BookingPage: React.FC = () => {
       {/* Food Items */}
       <section className="space-y-4">
         <h2 className="flex items-center gap-2 text-xl font-semibold text-white">
-          <UtensilsCrossed className="h-5 w-5 text-purple-400" />
+          <UtensilsCrossed className="h-5 w-5 text-amber-400" />
           <span>Add Food Items</span>
         </h2>
         <div className="grid gap-4 md:grid-cols-2">
@@ -341,12 +341,12 @@ export const BookingPage: React.FC = () => {
           {selectedRoom && bookingType !== 'hall' ? `${nights} night(s) × ₹${selectedRoom.price.toLocaleString('en-IN')}` : 'Select options above'}
         </div>
         <div className="mt-1 text-2xl font-bold text-white">
-          Total: <span className="text-purple-400">₹{totalAmount.toLocaleString('en-IN')}</span>
+          Total: <span className="text-amber-400">₹{totalAmount.toLocaleString('en-IN')}</span>
         </div>
         <button
           type="button"
           onClick={handleProceed}
-          className="mt-4 w-full max-w-md rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 py-3 text-sm font-semibold text-white transition hover:from-purple-500 hover:to-indigo-500"
+          className="mt-4 w-full max-w-md rounded-xl bg-amber-500 py-3 text-sm font-semibold text-gray-950 transition hover:bg-amber-400"
         >
           Proceed to Payment
         </button>
@@ -383,7 +383,7 @@ export const BookingPage: React.FC = () => {
               )}
               <div className="flex justify-between border-t border-gray-800 pt-2 font-bold">
                 <span className="text-white">Total</span>
-                <span className="text-purple-400">₹{totalAmount.toLocaleString('en-IN')}</span>
+                <span className="text-amber-400">₹{totalAmount.toLocaleString('en-IN')}</span>
               </div>
             </div>
 
@@ -399,7 +399,7 @@ export const BookingPage: React.FC = () => {
                 type="button"
                 disabled={submitting}
                 onClick={handleConfirmBooking}
-                className="flex-1 rounded-xl bg-purple-600 py-2.5 text-sm font-semibold text-white hover:bg-purple-500 disabled:opacity-50"
+                className="flex-1 rounded-xl bg-amber-500 py-2.5 text-sm font-semibold text-gray-950 hover:bg-amber-500 disabled:opacity-50"
               >
                 {submitting ? 'Booking...' : 'Confirm Booking'}
               </button>

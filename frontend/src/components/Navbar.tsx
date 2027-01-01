@@ -16,14 +16,14 @@ export const Navbar: React.FC = () => {
   const linkClass = (path: string) =>
     `flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium transition ${
       pathname === path
-        ? 'bg-purple-600/20 text-purple-300'
+        ? 'bg-amber-600/20 text-amber-300'
         : 'text-gray-300 hover:text-white hover:bg-gray-800'
     }`;
 
   return (
     <header className="sticky top-0 z-40 border-b border-gray-800 bg-gray-950/90 backdrop-blur">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
-        <Link to="/" className="flex items-center gap-2 text-lg font-bold text-purple-400">
+        <Link to="/" className="flex items-center gap-2 text-lg font-bold text-amber-400">
           <Building2 className="h-5 w-5" />
           <span>Grand Hotel</span>
         </Link>
@@ -66,7 +66,7 @@ export const Navbar: React.FC = () => {
               </Link>
               <Link
                 to="/register"
-                className="rounded-lg bg-purple-600 px-3 py-1.5 text-sm font-medium text-white transition hover:bg-purple-500"
+                className="rounded-lg bg-amber-500 px-3 py-1.5 text-sm font-semibold text-gray-950 transition hover:bg-amber-400"
               >
                 Register
               </Link>

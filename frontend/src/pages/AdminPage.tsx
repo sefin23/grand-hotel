@@ -64,7 +64,7 @@ export const AdminPage: React.FC = () => {
 
   return (
     <div className="mx-auto max-w-7xl space-y-8 px-4 py-10 sm:px-6">
-      <div className="flex items-center justify-center gap-2 text-2xl font-bold text-purple-400">
+      <div className="flex items-center justify-center gap-2 text-2xl font-bold text-amber-400">
         <ShieldCheck className="h-6 w-6" />
         <h1>Admin Dashboard</h1>
       </div>
@@ -90,7 +90,7 @@ export const AdminPage: React.FC = () => {
           {daily && (
             <div className="space-y-2 text-sm text-gray-300">
               <div>Total Bookings: <span className="font-semibold text-white">{daily.totalBookings}</span></div>
-              <div>Total Revenue: <span className="font-semibold text-purple-400">₹{daily.totalRevenue.toLocaleString('en-IN')}</span></div>
+              <div>Total Revenue: <span className="font-semibold text-amber-400">₹{daily.totalRevenue.toLocaleString('en-IN')}</span></div>
               <div>Room Bookings: {daily.roomBookings} | Hall Bookings: {daily.hallBookings}</div>
               {daily.topFoodItems.length > 0 && (
                 <div className="pt-2">
@@ -112,7 +112,7 @@ export const AdminPage: React.FC = () => {
             <div className="space-y-2 text-sm text-gray-300">
               <div>Month: <span className="font-semibold text-white">{monthly.month}/{monthly.year}</span></div>
               <div>Total Bookings: <span className="font-semibold text-white">{monthly.totalBookings}</span></div>
-              <div>Total Revenue: <span className="font-semibold text-purple-400">₹{monthly.totalRevenue.toLocaleString('en-IN')}</span></div>
+              <div>Total Revenue: <span className="font-semibold text-amber-400">₹{monthly.totalRevenue.toLocaleString('en-IN')}</span></div>
             </div>
           )}
         </div>
@@ -122,7 +122,7 @@ export const AdminPage: React.FC = () => {
       {monthly && (
         <div className="rounded-2xl border border-gray-800 bg-gray-900 p-6">
           <div className="flex items-center gap-2 text-sm font-semibold text-white">
-            <BarChart3 className="h-4 w-4 text-purple-400" />
+            <BarChart3 className="h-4 w-4 text-amber-400" />
             <span>Monthly Revenue Breakdown</span>
           </div>
           <div className="mt-4 flex h-36 items-end gap-1">
@@ -133,7 +133,7 @@ export const AdminPage: React.FC = () => {
                 className="flex flex-1 flex-col items-center justify-end h-full"
               >
                 <div
-                  className="w-full rounded-t bg-purple-500/80"
+                  className="w-full rounded-t bg-amber-500/80"
                   style={{ height: `${Math.max(4, (d.revenue / maxRevenue) * 100)}%` }}
                 />
                 <span className="mt-1 text-[10px] text-gray-500">{d.day}</span>
@@ -152,7 +152,7 @@ export const AdminPage: React.FC = () => {
             {ROOMS.map((r) => (
               <div key={r.id} className="flex justify-between rounded-lg bg-gray-950 px-3 py-2 text-xs">
                 <span className="text-gray-200">{r.type}</span>
-                <span className="text-purple-400">{r.total} available</span>
+                <span className="text-amber-400">{r.total} available</span>
               </div>
             ))}
           </div>
@@ -161,7 +161,7 @@ export const AdminPage: React.FC = () => {
             {HALLS.map((h) => (
               <div key={h.id} className="flex justify-between rounded-lg bg-gray-950 px-3 py-2 text-xs">
                 <span className="text-gray-200">{h.type}</span>
-                <span className="text-purple-400">{h.total} available</span>
+                <span className="text-amber-400">{h.total} available</span>
               </div>
             ))}
           </div>
@@ -178,7 +178,7 @@ export const AdminPage: React.FC = () => {
                 key={tab}
                 onClick={() => setFilter(tab)}
                 className={`rounded-lg px-3 py-1 text-xs font-medium capitalize ${
-                  filter === tab ? 'bg-purple-600 text-white' : 'bg-gray-800 text-gray-300'
+                  filter === tab ? 'bg-amber-500 text-gray-950' : 'bg-gray-800 text-gray-300'
                 }`}
               >
                 {tab === 'all' ? 'All Bookings' : `${tab} Bookings`}
@@ -210,7 +210,7 @@ export const AdminPage: React.FC = () => {
                       {b.checkInDate ? new Date(b.checkInDate).toLocaleDateString() : '-'} –{' '}
                       {b.checkOutDate ? new Date(b.checkOutDate).toLocaleDateString() : '-'}
                     </td>
-                    <td className="py-2.5 pr-4 font-semibold text-purple-400">
+                    <td className="py-2.5 pr-4 font-semibold text-amber-400">
                       ₹{b.totalAmount.toLocaleString('en-IN')}
                     </td>
                     <td className="py-2.5 pr-4">{b.status}</td>

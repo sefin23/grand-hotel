@@ -10,7 +10,7 @@ export const Footer: React.FC = () => {
     <footer className="border-t border-gray-800 bg-gray-950 py-8 text-sm text-gray-400">
       <div className="mx-auto flex max-w-7xl flex-col justify-between gap-6 px-4 sm:flex-row sm:px-6">
         <div>
-          <div className="flex items-center gap-2 font-semibold text-purple-400">
+          <div className="flex items-center gap-2 font-semibold text-amber-400">
             <Building2 className="h-4 w-4" />
             <span>Grand Hotel</span>
           </div>
@@ -21,11 +21,11 @@ export const Footer: React.FC = () => {
 
         <div className="flex flex-col gap-1.5 sm:text-right">
           <span className="font-semibold text-gray-200">Quick Links</span>
-          <Link to="/" className="hover:text-purple-400">Home</Link>
-          <Link to="/book" className="hover:text-purple-400">Book Now</Link>
-          <Link to="/profile" className="hover:text-purple-400">Profile</Link>
+          <Link to="/" className="hover:text-amber-400">Home</Link>
+          <Link to="/book" className="hover:text-amber-400">Book Now</Link>
+          <Link to="/profile" className="hover:text-amber-400">Profile</Link>
           {user?.role === 'admin' && (
-            <Link to="/admin" className="hover:text-purple-400">Admin Dashboard</Link>
+            <Link to="/admin" className="hover:text-amber-400">Admin Dashboard</Link>
           )}
         </div>
       </div>

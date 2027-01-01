@@ -21,7 +21,7 @@ export const HomePage: React.FC = () => {
           </p>
           <Link
             to="/book"
-            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-purple-600 to-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-lg transition hover:from-purple-500 hover:to-indigo-500"
+            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-amber-500 px-6 py-3 text-sm font-semibold text-gray-950 shadow-lg transition hover:bg-amber-400"
           >
             <CalendarCheck className="h-4 w-4" />
             <span>Book Your Experience</span>
@@ -35,7 +35,7 @@ export const HomePage: React.FC = () => {
           <h2 className="text-center text-2xl font-bold text-white">Why Choose Grand Hotel?</h2>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             <div className="rounded-xl border border-gray-800 bg-gray-950/80 p-6 text-center">
-              <BedDouble className="mx-auto h-8 w-8 text-purple-400" />
+              <BedDouble className="mx-auto h-8 w-8 text-amber-400" />
               <h3 className="mt-4 text-lg font-semibold text-white">Luxurious Rooms</h3>
               <p className="mt-2 text-sm text-gray-400">
                 From cozy singles to spacious family suites, find the perfect room for your comfort.
@@ -43,7 +43,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="rounded-xl border border-gray-800 bg-gray-950/80 p-6 text-center">
-              <Users className="mx-auto h-8 w-8 text-purple-400" />
+              <Users className="mx-auto h-8 w-8 text-amber-400" />
               <h3 className="mt-4 text-lg font-semibold text-white">Versatile Venues</h3>
               <p className="mt-2 text-sm text-gray-400">
                 Book auditoriums and conference rooms for events of any scale.
@@ -51,7 +51,7 @@ export const HomePage: React.FC = () => {
             </div>
 
             <div className="rounded-xl border border-gray-800 bg-gray-950/80 p-6 text-center">
-              <UtensilsCrossed className="mx-auto h-8 w-8 text-purple-400" />
+              <UtensilsCrossed className="mx-auto h-8 w-8 text-amber-400" />
               <h3 className="mt-4 text-lg font-semibold text-white">Gourmet Dining</h3>
               <p className="mt-2 text-sm text-gray-400">
                 Enhance your booking with delicious food options tailored to your taste.
@@ -63,14 +63,14 @@ export const HomePage: React.FC = () => {
 
       {/* Bottom CTA Banner */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="rounded-2xl bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 p-10 text-center text-white shadow-xl">
+        <div className="rounded-2xl border border-amber-500/30 bg-gray-900 p-10 text-center text-white shadow-xl">
           <h2 className="text-2xl font-bold sm:text-3xl">Ready to Book Your Stay?</h2>
           <p className="mx-auto mt-2 max-w-xl text-sm text-white/90">
             Experience the future of hospitality. Secure your booking today and enjoy exclusive benefits.
           </p>
           <Link
             to="/book"
-            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-white px-6 py-2.5 text-sm font-semibold text-purple-700 transition hover:bg-gray-100"
+            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-amber-500 px-6 py-2.5 text-sm font-semibold text-gray-950 transition hover:bg-amber-400"
           >
             <span>Get Started</span>
             <ArrowRight className="h-4 w-4" />
