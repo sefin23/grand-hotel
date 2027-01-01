@@ -2,10 +2,27 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import crypto from 'crypto';
+import bcrypt from 'bcryptjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, '..', 'data');
 const DB_FILE = path.join(DATA_DIR, 'db.json');
+
+function ensureDefaultAdmin(db) {
+  const hasAdmin = db.users.some((u) => u.role === 'admin');
+  if (!hasAdmin) {
+    db.users.push({
+      _id: crypto.randomUUID(),
+      name: 'Admin',
+      email: 'admin@grandhotel.com',
+      password: bcrypt.hashSync(process.env.ADMIN_PASSWORD || 'admin123', 10),
+      role: 'admin',
+      createdAt: new Date().toISOString(),
+    });
+    return true;
+  }
+  return false;
+}
 
 function readDb() {
   if (!fs.existsSync(DATA_DIR)) {
@@ -13,10 +30,15 @@ function readDb() {
   }
   if (!fs.existsSync(DB_FILE)) {
     const initial = { users: [], bookings: [] };
+    ensureDefaultAdmin(initial);
     fs.writeFileSync(DB_FILE, JSON.stringify(initial, null, 2));
     return initial;
   }
-  return JSON.parse(fs.readFileSync(DB_FILE, 'utf-8'));
+  const db = JSON.parse(fs.readFileSync(DB_FILE, 'utf-8'));
+  if (ensureDefaultAdmin(db)) {
+    fs.writeFileSync(DB_FILE, JSON.stringify(db, null, 2));
+  }
+  return db;
 }
 
 function writeDb(db) {

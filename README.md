@@ -89,7 +89,7 @@ npm start
 ```
 The server runs on `http://localhost:5000`.
 
-- **No MongoDB required:** If MongoDB isn't running, the backend automatically saves data locally to `backend/data/db.json`.
+- **No MongoDB required:** If MongoDB isn't running, the backend automatically saves data locally to `backend/data/db.json` and seeds a default admin account (`admin@grandhotel.com` / `admin123`).
 - **Optional MongoDB:** Copy `backend/.env.example` to `backend/.env` and set `MONGODB_URI` (local MongoDB or MongoDB Atlas) and `JWT_SECRET`.
 
 ### 2. Start the Frontend

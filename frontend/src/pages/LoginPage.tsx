@@ -78,6 +78,10 @@ export const LoginPage: React.FC = () => {
             Register
           </Link>
         </p>
+        <div className="mt-4 rounded-lg border border-gray-800 bg-gray-950 px-3 py-2 text-center text-xs text-gray-400">
+          Default Admin: <span className="text-gray-200">admin@grandhotel.com</span> /{' '}
+          <span className="text-gray-200">admin123</span>
+        </div>
       </div>
     </div>
   );
